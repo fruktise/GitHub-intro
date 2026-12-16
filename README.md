@@ -116,4 +116,4 @@ Use this [web-compiler](https://www.onlinegdb.com/online_c++_compiler) to check 
 
 Here is the image I personally like: it represents a place that makes me feel calm and happy.
 
-![Sea at dusk](images/IMG_3313.jpeg)
+![Sea at dusk](images/IMG_3313.jpeg?v=2)
